@@ -1,0 +1,25 @@
+quantity,reported,computed,agrees
+"linear logistic inter-seed, p",0.32,0.3152909625426148,True
+"quadratic inter-seed, L p",0.0199,0.07528055355213625,False
+"quadratic inter-seed, L2 p",0.0312,0.031184721240496906,True
+"quadratic inter-seed, vertex",26.4,26.387863661782138,True
+"backbone weighted GLM, L2 p",0.0001,0.03143651758873769,False
+LR test chi2,14.76,14.759017455227877,True
+LR test p,0.00012,0.0001221618855263107,True
+"total built, design cluster-robust beta",-0.0204,-0.020419484701369686,True
+"total built, design cluster-robust p",0.0204,0.020426256823281582,True
+joint: inter-seed p,0.0009,0.000154575470804563,True
+joint: inter-seed^2 p,0.0053,0.005338582071599734,True
+joint: total built p,0.0001,5.311182587327442e-05,True
+"excl <10, L p",0.0087,0.001192067512918399,False
+"excl <10, L2 p",0.0285,0.028513331255441653,True
+fail ipAE only,316.0,316.0,True
+fail contacts only,0.0,0.0,True
+fail both,8.0,8.0,True
+"ipAE continuous, L p",0.126,0.2872980697516129,False
+"ipAE continuous, L2 p",0.147,0.14669111665629853,True
+inter-seed quintile 1 pass rate,0.712,0.7119205298013245,True
+inter-seed quintile 2 pass rate,0.725,0.7248322147651006,True
+inter-seed quintile 3 pass rate,0.799,0.7992831541218638,True
+inter-seed quintile 4 pass rate,0.861,0.8605577689243028,True
+inter-seed quintile 5 pass rate,0.765,0.7647058823529411,True

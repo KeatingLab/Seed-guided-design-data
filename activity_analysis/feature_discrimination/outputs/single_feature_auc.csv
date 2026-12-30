@@ -1,0 +1,17 @@
+feature,label,group,direction,AUROC,AUPRC,n,n_active,label_definition,prevalence
+plddt_binder,Binder pLDDT (AF2 complex),AF2 initial-guess model,1,0.6439949346840843,0.04752070402545819,1397,33,ER_S2>4,0.0236
+esm3dg_mean,ESM3ΔG (per residue),AF3 monomer (apo),1,0.6168688349773394,0.06139790966818074,1397,33,ER_S2>4,0.0236
+rosetta_ddg_bind,Rosetta interface $\Delta\Delta G$,AF3 complex (holo),-1,0.6103261352528215,0.044314138985720064,1397,33,ER_S2>4,0.0236
+holo_chainA_plddt,Binder pLDDT (AF3 complex),AF3 complex (holo),1,0.6012729938683019,0.03697166249027424,1397,33,ER_S2>4,0.0236
+specific_contacts,Binder atoms at active site (≤3 Å),AF2 initial-guess model,1,0.599473473740336,0.031250879173797055,1397,33,ER_S2>4,0.0236
+Alpha_Helix_Percent,α-Helix content (%),AF2 initial-guess model,1,0.5893650582067005,0.04205324199247894,1397,33,ER_S2>4,0.0236
+holo_ipae,ipAE (AF3 complex),AF3 complex (holo),-1,0.5890095974406824,0.03357522437511537,1397,33,ER_S2>4,0.0236
+rosetta_score,Rosetta monomer score,AF3 monomer (apo),-1,0.5819670310139519,0.031495196676817785,1397,33,ER_S2>4,0.0236
+pae_interaction,ipAE (AF2 complex),AF2 initial-guess model,-1,0.5791455611836843,0.06235176594192333,1397,33,ER_S2>4,0.0236
+RLA_score,RLA score (interface),AF2 initial-guess model,1,0.5766795521194348,0.030596501642747305,1397,33,ER_S2>4,0.0236
+ipsae,ipSAE (AF3 complex),AF3 complex (holo),1,0.5715586954589887,0.03783164039376456,1397,33,ER_S2>4,0.0236
+total_contacts,Target residues contacted (≤4 Å),AF2 initial-guess model,1,0.525526526259664,0.02568918823857485,1397,33,ER_S2>4,0.0236
+Protein_Length,Binder length (residues),Design sequence,1,0.523327112769928,0.028721537435703593,1397,33,ER_S2>4,0.0236
+RMSD_All_ChainA,"RMSD, all binder residues",AF2 initial-guess model,-1,0.5230494090464766,0.02461206452421677,1397,33,ER_S2>4,0.0236
+rmsd_holo_apo_backbone,"RMSD, bound vs unbound",AF3 holo vs apo,-1,0.5064094019372611,0.024138239206546102,1397,33,ER_S2>4,0.0236
+RMSD_NonDesignable,"RMSD, seed residues",AF2 initial-guess model,-1,0.4781502710388341,0.022526143122178093,1397,33,ER_S2>4,0.0236

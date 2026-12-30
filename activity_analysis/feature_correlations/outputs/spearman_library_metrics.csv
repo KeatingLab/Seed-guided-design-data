@@ -1,0 +1,46 @@
+metric_y,label_y,metric_x,label_x,spearman_rho,n
+pae_interaction,ipAE (interface PAE),Log2_Enrichment_S2,ER (selection round 2),-0.020445874866940147,1397
+plddt_binder,Binder pLDDT (in complex),Log2_Enrichment_S2,ER (selection round 2),0.018933055553712875,1397
+plddt_binder,Binder pLDDT (in complex),pae_interaction,ipAE (interface PAE),-0.8250514203870428,1402
+RMSD_All_ChainA,"RMSD, all binder residues (Å)",Log2_Enrichment_S2,ER (selection round 2),-0.061910933161498365,1397
+RMSD_All_ChainA,"RMSD, all binder residues (Å)",pae_interaction,ipAE (interface PAE),0.483551379590768,1402
+RMSD_All_ChainA,"RMSD, all binder residues (Å)",plddt_binder,Binder pLDDT (in complex),-0.4746976614535025,1402
+RMSD_NonDesignable,"RMSD, seed residues (Å)",Log2_Enrichment_S2,ER (selection round 2),-0.06310689550672703,1397
+RMSD_NonDesignable,"RMSD, seed residues (Å)",pae_interaction,ipAE (interface PAE),0.42758808334827214,1402
+RMSD_NonDesignable,"RMSD, seed residues (Å)",plddt_binder,Binder pLDDT (in complex),-0.4847482252721672,1402
+RMSD_NonDesignable,"RMSD, seed residues (Å)",RMSD_All_ChainA,"RMSD, all binder residues (Å)",0.6504031887210805,1402
+total_contacts,Target residues contacted (≤4 Å),Log2_Enrichment_S2,ER (selection round 2),-0.022101748305485284,1397
+total_contacts,Target residues contacted (≤4 Å),pae_interaction,ipAE (interface PAE),-0.28235282448807675,1402
+total_contacts,Target residues contacted (≤4 Å),plddt_binder,Binder pLDDT (in complex),0.21584501971801529,1402
+total_contacts,Target residues contacted (≤4 Å),RMSD_All_ChainA,"RMSD, all binder residues (Å)",-0.22696292737573667,1402
+total_contacts,Target residues contacted (≤4 Å),RMSD_NonDesignable,"RMSD, seed residues (Å)",-0.26997382762726174,1402
+specific_contacts,Binder atoms at active site (≤3 Å),Log2_Enrichment_S2,ER (selection round 2),0.024316117845115084,1397
+specific_contacts,Binder atoms at active site (≤3 Å),pae_interaction,ipAE (interface PAE),-0.07403740298507774,1402
+specific_contacts,Binder atoms at active site (≤3 Å),plddt_binder,Binder pLDDT (in complex),0.055239801968403494,1402
+specific_contacts,Binder atoms at active site (≤3 Å),RMSD_All_ChainA,"RMSD, all binder residues (Å)",-0.04536222483024009,1402
+specific_contacts,Binder atoms at active site (≤3 Å),RMSD_NonDesignable,"RMSD, seed residues (Å)",0.02105279452480168,1402
+specific_contacts,Binder atoms at active site (≤3 Å),total_contacts,Target residues contacted (≤4 Å),0.2141198549089433,1402
+Protein_Length,Binder length (residues),Log2_Enrichment_S2,ER (selection round 2),-0.2594111968422276,1397
+Protein_Length,Binder length (residues),pae_interaction,ipAE (interface PAE),0.10779421015370806,1402
+Protein_Length,Binder length (residues),plddt_binder,Binder pLDDT (in complex),0.04929870653753894,1402
+Protein_Length,Binder length (residues),RMSD_All_ChainA,"RMSD, all binder residues (Å)",0.018218077268114884,1402
+Protein_Length,Binder length (residues),RMSD_NonDesignable,"RMSD, seed residues (Å)",-0.056012102771073706,1402
+Protein_Length,Binder length (residues),total_contacts,Target residues contacted (≤4 Å),0.13259608635246226,1402
+Protein_Length,Binder length (residues),specific_contacts,Binder atoms at active site (≤3 Å),0.0664928459317955,1402
+Alpha_Helix_Percent,α-Helix content (%),Log2_Enrichment_S2,ER (selection round 2),0.11967789425753046,1397
+Alpha_Helix_Percent,α-Helix content (%),pae_interaction,ipAE (interface PAE),0.12293927904193526,1402
+Alpha_Helix_Percent,α-Helix content (%),plddt_binder,Binder pLDDT (in complex),0.09464137755659184,1402
+Alpha_Helix_Percent,α-Helix content (%),RMSD_All_ChainA,"RMSD, all binder residues (Å)",0.017735411268690125,1402
+Alpha_Helix_Percent,α-Helix content (%),RMSD_NonDesignable,"RMSD, seed residues (Å)",-0.06390183773001172,1402
+Alpha_Helix_Percent,α-Helix content (%),total_contacts,Target residues contacted (≤4 Å),0.09934746180397848,1402
+Alpha_Helix_Percent,α-Helix content (%),specific_contacts,Binder atoms at active site (≤3 Å),0.07149180242115456,1402
+Alpha_Helix_Percent,α-Helix content (%),Protein_Length,Binder length (residues),0.017974954249975705,1402
+RLA_score,RLA score (interface),Log2_Enrichment_S2,ER (selection round 2),0.1789645315314575,1397
+RLA_score,RLA score (interface),pae_interaction,ipAE (interface PAE),0.08481982353323216,1402
+RLA_score,RLA score (interface),plddt_binder,Binder pLDDT (in complex),-0.019809344547764257,1402
+RLA_score,RLA score (interface),RMSD_All_ChainA,"RMSD, all binder residues (Å)",0.020215676798145003,1402
+RLA_score,RLA score (interface),RMSD_NonDesignable,"RMSD, seed residues (Å)",0.11471723146248705,1402
+RLA_score,RLA score (interface),total_contacts,Target residues contacted (≤4 Å),-0.15445235137522784,1402
+RLA_score,RLA score (interface),specific_contacts,Binder atoms at active site (≤3 Å),0.005676404456871371,1402
+RLA_score,RLA score (interface),Protein_Length,Binder length (residues),-0.5020340822445358,1402
+RLA_score,RLA score (interface),Alpha_Helix_Percent,α-Helix content (%),0.10186998581898574,1402

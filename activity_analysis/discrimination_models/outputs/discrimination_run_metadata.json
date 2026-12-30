@@ -1,0 +1,11 @@
+{
+  "seed": 0,
+  "n_splits": 5,
+  "cv": "StratifiedGroupKFold",
+  "group": "new_backbone_name",
+  "label": "ER_S2>4",
+  "n": 1397,
+  "n_active": 33,
+  "prevalence": 0.023622047244094488,
+  "sklearn_pipeline": "SimpleImputer(median) -> StandardScaler -> LogisticRegression(l2, C=1.0, lbfgs, max_iter=5000)"
+}

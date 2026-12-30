@@ -1,0 +1,8 @@
+model,n_features,n,n_active,prevalence,auroc_mean,auroc_std,auprc_mean,auprc_std,auroc_oof,auprc_oof,features
+a_aa_composition_only,20,1397,33,0.0236,0.6806,0.1251,0.0986,0.1042,0.6145,0.0406,aa_frac_A;aa_frac_C;aa_frac_D;aa_frac_E;aa_frac_F;aa_frac_G;aa_frac_H;aa_frac_I;aa_frac_K;aa_frac_L;aa_frac_M;aa_frac_N;aa_frac_P;aa_frac_Q;aa_frac_R;aa_frac_S;aa_frac_T;aa_frac_V;aa_frac_W;aa_frac_Y
+e_structural_plus_composition,31,1397,33,0.0236,0.6208,0.0721,0.0442,0.0265,0.6056,0.0307,pae_interaction;plddt_binder;RMSD_All_ChainA;RMSD_NonDesignable;RMSD_Designable;Alpha_Helix_Percent;Protein_Length;RLA_score;specific_contacts;ipsae;rmsd_holo_apo_backbone;aa_frac_A;aa_frac_C;aa_frac_D;aa_frac_E;aa_frac_F;aa_frac_G;aa_frac_H;aa_frac_I;aa_frac_K;aa_frac_L;aa_frac_M;aa_frac_N;aa_frac_P;aa_frac_Q;aa_frac_R;aa_frac_S;aa_frac_T;aa_frac_V;aa_frac_W;aa_frac_Y
+f_active_site_contacts_only,1,1397,33,0.0236,0.584,0.1027,0.0332,0.0252,0.3559,0.0181,specific_contacts
+d_structural_all,11,1397,33,0.0236,0.51,0.0983,0.0405,0.0296,0.4323,0.0214,pae_interaction;plddt_binder;RMSD_All_ChainA;RMSD_NonDesignable;RMSD_Designable;Alpha_Helix_Percent;Protein_Length;RLA_score;specific_contacts;ipsae;rmsd_holo_apo_backbone
+c_prespecified_four,4,1397,33,0.0236,0.4921,0.0978,0.0452,0.0409,0.4185,0.025,Alpha_Helix_Percent;RMSD_NonDesignable;pae_interaction;ipsae
+g_ipsae_only,1,1397,33,0.0236,0.4146,0.116,0.0244,0.0137,0.3424,0.0173,ipsae
+b_bound_unbound_rmsd_only,1,1397,33,0.0236,0.3825,0.1407,0.0259,0.0188,0.2601,0.0152,rmsd_holo_apo_backbone

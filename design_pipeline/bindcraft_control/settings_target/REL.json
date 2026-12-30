@@ -1,0 +1,9 @@
+{
+    "design_path": "/path/to/workdir/designs_BindCraft/REL/control_1",
+    "binder_name": "2kc8_A",
+    "starting_pdb": "/path/to/BindCraft/2kc8_A.pdb",
+    "chains": "A",
+    "target_hotspot_residues": "16,23,27,28,45,54,61",
+    "lengths": [44, 114],
+    "number_of_final_designs": 100
+}

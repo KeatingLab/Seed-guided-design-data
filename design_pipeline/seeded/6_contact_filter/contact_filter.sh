@@ -1,0 +1,52 @@
+#!/bin/bash
+
+# Slurm sbatch options
+#SBATCH -o /path/to/workdir/SwanSeeds/logfiles/contact.sh.log-%j	#logfile name
+#SBATCH -c 20 #cpus (per node)
+#SBATCH --gres=gpu:volta:1
+#SBATCH --array=1 # Job array, dynamically calculated
+#Generate protein designs using lengths 30-35, 36-40, 41-45, 46-50, 51-55, 56-60 and full hotspot, HS1, HS2, and HS1+HS2
+
+
+# Compute indices for the current array job
+index_file1=$(($SLURM_ARRAY_TASK_ID / ${#file2_array[@]}))
+index_file2=$(($SLURM_ARRAY_TASK_ID % ${#file2_array[@]}))
+
+# Extract arguments for this job
+arg1=${file1_array[$index_file1]}
+arg2=${file2_array[$index_file2]}
+
+escaped_arg1=$(printf '%q' "$arg1")
+escaped_arg2=$(printf '%q' "$arg2")
+
+# PART 1: Generating RFDiffusion Backbones
+
+name="SwanSeeds_HSs_${SLURM_ARRAY_TASK_ID}"
+#direct=/path/to/workdir/rele_testings/rele_Dustin_1
+
+mkdir ./SwanSeeds_binder_design/$name/contacts
+
+# PART 1.5: Filtering RFDiffusion Backbones with RLA
+
+#binder_path=ToxN_testings/ToxN_Dustin_1
+#full_path=/path/to/workdir/rele_testings/rele_Dustin_1/rele_binder_design
+module purge
+part_path="SwanSeeds_binder_design/"+$name
+
+# Loading the required module
+#module load anaconda
+
+# Activate Conda environment
+#source /path/to/env/rla/bin/activate
+# Do the extra step to make 'conda activate' possible inside a script
+# running proteinmpnn 
+__conda_setup="$('/path/to/conda/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+eval "$__conda_setup"
+
+source /path/to/conda/bin/activate  # adjust path if needed
+conda activate rla-test
+
+#test active environment
+echo "Active Conda environment: $(conda info --envs | grep '*' | awk '{print $1}')"
+
+python contacts_filter.py $name

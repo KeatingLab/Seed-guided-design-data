@@ -1,0 +1,14 @@
+{
+  "figure": "connector_length_outcomes.png",
+  "binning": "equal-n quintiles of each position's built length",
+  "n_quantiles": 5,
+  "error_bars": "Wilson 95% interval for a proportion",
+  "pae_cutoff": 10,
+  "contacts_cutoff": 26,
+  "er_convention": "ER = log2(post/input); ER > 2 == 4-fold linear",
+  "n_designs": 1402,
+  "n_backbones": 456,
+  "comp_pass_rate": 0.7689015691868759,
+  "active_rate": 0.023622047244094488,
+  "n_active": 33
+}

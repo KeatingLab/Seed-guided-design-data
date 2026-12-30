@@ -1,0 +1,5 @@
+model,n_features,cv_auroc,cv_auroc_sd,cv_auprc
+AA composition only,20,0.6806,0.1251,0.0986
+ESM3dG only,2,0.5573,0.0832,0.0334
+AA + ESM3dG,22,0.7008,0.1235,0.0787
+ESM3dG residual (AA removed) only,1,0.5244,0.0895,0.0409

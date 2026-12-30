@@ -1,0 +1,16 @@
+label_definition,model,n,n_active,prevalence,auroc_mean,auprc_mean
+ER_S2>1,a_aa_composition_only,1397,63,0.0451,0.7256,0.1314
+ER_S2>1,d_structural_all,1397,63,0.0451,0.6546,0.1091
+ER_S2>1,e_structural_plus_composition,1397,63,0.0451,0.7385,0.124
+ER_S1>1,a_aa_composition_only,1397,66,0.0472,0.6321,0.1132
+ER_S1>1,d_structural_all,1397,66,0.0472,0.5941,0.08
+ER_S1>1,e_structural_plus_composition,1397,66,0.0472,0.6476,0.1065
+ER_S1>1_and_S2>1,a_aa_composition_only,1397,54,0.0387,0.7218,0.1157
+ER_S1>1_and_S2>1,d_structural_all,1397,54,0.0387,0.5879,0.0665
+ER_S1>1_and_S2>1,e_structural_plus_composition,1397,54,0.0387,0.7145,0.1083
+ER_S2>2,a_aa_composition_only,1397,46,0.0329,0.7486,0.177
+ER_S2>2,d_structural_all,1397,46,0.0329,0.5278,0.0508
+ER_S2>2,e_structural_plus_composition,1397,46,0.0329,0.6933,0.0912
+ER_S2>4,a_aa_composition_only,1397,33,0.0236,0.6806,0.0986
+ER_S2>4,d_structural_all,1397,33,0.0236,0.51,0.0405
+ER_S2>4,e_structural_plus_composition,1397,33,0.0236,0.6208,0.0442
